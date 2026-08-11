@@ -1,0 +1,16 @@
+.gradle/
+build/
+*.apk
+*.ap_
+local.properties
+bin/
+gen/
+*.dex
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+.vscode/
+out/
+*.log
